@@ -1,0 +1,75 @@
+{
+  "Le Mans (Circuit de la Sarthe)": {
+    "Ferrari 499P (Hypercar)": {
+      "Neumáticos": {
+        "Compuesto": "Michelin Medium",
+        "Presiones (PSI)": "FL: 27.5 | FR: 27.5 | RL: 28.0 | RR: 28.0"
+      },
+      "Aerodinámica": {
+        "Alerón Trasero": "P1 (Low Drag)",
+        "Alerón Delantero": "2.5 grados",
+        "Conductos Freno": "Del: 40% | Tras: 30%"
+      },
+      "Suspensión": {
+        "Muelles (N/mm)": "Del: 260 | Tras: 240",
+        "Barra Estabilizadora": "Del: 150 N/mm | Tras: 80 N/mm",
+        "Altura (Ride Height)": "Del: 55mm | Tras: 58mm"
+      },
+      "Electrónica": {
+        "Control Tracción (TC1)": "3",
+        "Control Tracción (TC2)": "5",
+        "Brake Migration": "-1.5%",
+        "Hybrid Deployment": "Balanced"
+      },
+      "Transmisión": {
+        "Diferencial Preload": "70 Nm",
+        "Rampas (Accel/Decel)": "45° / 50°"
+      }
+    },
+    "Porsche 911 RSR (GTE)": {
+      "Neumáticos": {
+        "Compuesto": "Soft (Cold weather)",
+        "Presiones (PSI)": "FL: 26.0 | FR: 26.0 | RL: 26.5 | RR: 26.5"
+      },
+      "Aerodinámica": {
+        "Alerón Trasero": "P1 (Mínima)",
+        "Splitter": "Standard"
+      },
+      "Suspensión": {
+        "Muelles": "Del: 190 | Tras: 210",
+        "Barra Estabilizadora": "Del: Soft | Tras: Med",
+        "Altura": "Del: 60mm | Tras: 70mm"
+      },
+      "Electrónica": {
+        "TC": "4",
+        "ABS": "5"
+      },
+      "Transmisión": {
+        "Diferencial Preload": "110 Nm"
+      }
+    }
+  },
+  "Spa-Francorchamps": {
+    "Ferrari 499P (Hypercar)": {
+      "Neumáticos": {
+        "Compuesto": "Michelin Hard",
+        "Presiones (PSI)": "FL: 28.0 | FR: 28.0 | RL: 28.5 | RR: 28.5"
+      },
+      "Aerodinámica": {
+        "Alerón Trasero": "P4 (Medium)",
+        "Alerón Delantero": "4.0 grados"
+      },
+      "Suspensión": {
+        "Muelles": "Del: 280 | Tras: 270",
+        "Altura": "Del: 52mm | Tras: 60mm"
+      },
+      "Electrónica": {
+        "Control Tracción (TC1)": "4",
+        "Hybrid Deployment": "Attack"
+      },
+      "Transmisión": {
+        "Diferencial Preload": "60 Nm"
+      }
+    }
+  }
+}
